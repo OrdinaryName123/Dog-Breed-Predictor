@@ -16,7 +16,7 @@ The trained model was used to classify individual dog images and return its high
 
 ### Example 1
 
-![Dog Breed Prediction](screenshots/prediction_1.png)
+<img width="603" height="177" alt="prediction_1" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
 
 ### Example 2
 
@@ -346,8 +346,7 @@ This project provided practical experience across the machine-learning developme
 - TorchScript model export
 - Debugging and iterative experimentation
 
-Most importantly, the project provided practical experience taking a machine-learning problem from a large<img width="603" height="177" alt="prediction_1" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
- raw dataset through to a trained, evaluated and exportable model.
+Most importantly, the project provided practical experience taking a machine-learning problem from a large raw dataset through to a trained, evaluated and exportable model.
 
 ## 👨‍💻 Author
 
