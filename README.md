@@ -9,16 +9,23 @@ A computer vision project exploring the use of **transfer learning and deep lear
 The final model uses a pretrained **EfficientNet-B3** architecture, fine-tuned on a large-scale dog-breed dataset using **PyTorch**.
 
 ---
+# 🏆 Final Results
 
-## 📸 Example Predictions
-
-The trained model was used to classify individual dog images and return its highest-probability breed predictions.
-
-### Final Test Results on Accuracy
+The final model was evaluated on **17,155 held-out test images**.
 
 <img width="603" height="177" alt="high performance" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
 
+### What does this mean?
 
+**Top-1 accuracy of 83.11%**
+
+The correct breed was the model's highest-probability prediction for **83.11% of test images**.
+
+**Top-5 accuracy of 97.92%**
+
+The correct breed appeared within the model's five highest-probability predictions for **97.92% of test images**.
+
+This demonstrates that while the model does not always select the correct breed as its first prediction, it is generally able to identify a small group of likely breeds containing the correct answer.
 
 ---
 
@@ -148,32 +155,6 @@ Label smoothing was used with a value of **0.1** to reduce overconfidence in pre
 ## 📈 OneCycle Learning Rate
 
 A **OneCycleLR** learning-rate schedule was used to dynamically adjust the learning rate throughout training.
-
----
-
-# 🏆 Final Results
-
-The final model was evaluated on **17,155 held-out test images**.
-
-| Metric | Result |
-|---|---:|
-| **Test Images** | **17,155** |
-| **Correct Predictions** | **14,257** |
-| **Incorrect Predictions** | **2,898** |
-| **Top-1 Accuracy** | **83.11%** |
-| **Top-5 Accuracy** | **97.92%** |
-
-### What does this mean?
-
-**Top-1 accuracy of 83.11%**
-
-The correct breed was the model's highest-probability prediction for **83.11% of test images**.
-
-**Top-5 accuracy of 97.92%**
-
-The correct breed appeared within the model's five highest-probability predictions for **97.92% of test images**.
-
-This demonstrates that while the model does not always select the correct breed as its first prediction, it is generally able to identify a small group of likely breeds containing the correct answer.
 
 ---
 
