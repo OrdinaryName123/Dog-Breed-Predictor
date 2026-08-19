@@ -16,7 +16,7 @@ The trained model was used to classify individual dog images and return its high
 
 ### Final Test Results on Accuracy
 
-<img width="456" height="168" alt="high performance" src="https://github.com/user-attachments/assets/93ac677d-ee09-4d29-96bd-8c4d30674014" /><img width="445" height="136" alt="more challenging breeds" src="https://github.com/user-attachments/assets/9d77f1c3-5d04-4fb7-afe3-50c4f19cc47d" />
+<img width="603" height="177" alt="high performance" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
 
 
 
@@ -185,19 +185,11 @@ Performance varied considerably between individual breeds. Some breeds achieved 
 
 ### Examples of High-Performing Breeds
 
-<img width="603" height="177" alt="high performance" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
+<img width="456" height="168" alt="high performance" src="https://github.com/user-attachments/assets/93ac677d-ee09-4d29-96bd-8c4d30674014" />
 
 ### Examples of More Challenging Breeds
 
-| Breed | Accuracy |
-|---|---:|
-| Walker Hound | **20.39%** |
-| Appenzeller | **47.83%** |
-| Cardigan | **51.55%** |
-| Papillon | **52.40%** |
-| Yorkshire Terrier | **55.19%** |
-| Shih Tzu | **55.28%** |
-| Samoyed | **56.27%** |
+<img width="445" height="136" alt="more challenging breeds" src="https://github.com/user-attachments/assets/9d77f1c3-5d04-4fb7-afe3-50c4f19cc47d" />
 
 These results demonstrate that some breeds are considerably more difficult to distinguish than others, particularly when breeds have similar physical characteristics.
 
