@@ -323,3 +323,37 @@ dog-breed-classifier/
 │
 ├── requirements.txt
 └── README.md
+```
+
+## 📚 What I Learned
+
+This project provided practical experience across the machine-learning development lifecycle, including:
+
+- Large-scale dataset preparation
+- Image preprocessing
+- Computer vision
+- Deep learning
+- Transfer learning
+- PyTorch
+- TensorFlow
+- Data augmentation
+- Handling class imbalance
+- Model fine-tuning
+- Training optimisation
+- Model evaluation
+- Per-class performance analysis
+- GPU-accelerated training
+- TorchScript model export
+- Debugging and iterative experimentation
+
+Most importantly, the project provided practical experience taking a machine-learning problem from a large<img width="603" height="177" alt="prediction_1" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
+ raw dataset through to a trained, evaluated and exportable model.
+
+## 👨‍💻 Author
+
+**Morgan John**
+
+BSc Computer Science  
+Cardiff University
+
+GitHub: [OrdinaryName123](https://github.com/OrdinaryName123)
