@@ -14,19 +14,11 @@ The final model uses a pretrained **EfficientNet-B3** architecture, fine-tuned o
 
 The trained model was used to classify individual dog images and return its highest-probability breed predictions.
 
-### Example 1
+### Final Test Results on Accuracy
 
-<img width="603" height="177" alt="prediction_1" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
+<img width="456" height="168" alt="high performance" src="https://github.com/user-attachments/assets/93ac677d-ee09-4d29-96bd-8c4d30674014" /><img width="445" height="136" alt="more challenging breeds" src="https://github.com/user-attachments/assets/9d77f1c3-5d04-4fb7-afe3-50c4f19cc47d" />
 
-### Example 2
 
-![Dog Breed Prediction](screenshots/prediction_2.png)
-
-### Example 3
-
-![Dog Breed Prediction](screenshots/prediction_3.png)
-
-> **Note:** Replace the image filenames above with the screenshots you actually add to the `screenshots` folder.
 
 ---
 
@@ -193,15 +185,7 @@ Performance varied considerably between individual breeds. Some breeds achieved 
 
 ### Examples of High-Performing Breeds
 
-| Breed | Accuracy |
-|---|---:|
-| Afghan Hound | **99.36%** |
-| Pembroke | **99.22%** |
-| Keeshond | **98.35%** |
-| Saint Bernard | **98.31%** |
-| Scottish Deerhound | **97.62%** |
-| German Short-Haired Pointer | **96.58%** |
-| Pug | **95.00%** |
+<img width="603" height="177" alt="high performance" src="https://github.com/user-attachments/assets/7278e918-3b26-4622-8536-dbbaa80db693" />
 
 ### Examples of More Challenging Breeds
 
